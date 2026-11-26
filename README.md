@@ -13,8 +13,9 @@ A distributed marketplace backend built with Go
 
 ## Repositories
 
-### Microservices
+### Services
 
+- [api-gw](https://github.com/dz-market/api-gw) - Public REST gateway for internal gRPC services.
 - [svc-auth](https://github.com/dz-market/svc-auth) - Authentication, tokens and sessions.
 - [svc-user](https://github.com/dz-market/svc-user) - User profiles and personal data.
 
